@@ -1,5 +1,3 @@
-# Documentation
-
 ## Types
 ### Numbers
 The operators are `+`, `-`, `*`, `/`, and `%`. Parentheses (`()`) can be used for grouping. Here are some examples:
