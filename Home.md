@@ -6,6 +6,8 @@ Goto:
 
 [The Quick Start Guide](https://github.com/MonliH/CobaltLang/wiki/Quick-Start-Guide)
 
+[The Todo List](https://github.com/MonliH/CobaltLang/wiki/TODO)
+
 How to do Hello World in Cobalt:
 ~~~
 display: "Hello, World";
