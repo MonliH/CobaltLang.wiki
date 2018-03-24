@@ -1,1 +1,1 @@
-Cobalt is a dynamically typed programming language that is transpiled to the Go programming language.
+**Cobalt** is a dynamically typed programming language that is transpiled to the Go programming language.
