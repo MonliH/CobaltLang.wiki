@@ -1,5 +1,5 @@
 ## Basics
-You **need** a semicolon at the end of each line. Whitespace does not matter. You can use the keyword `display` to print things into the console.
+You **must** have a semicolon at the end of each line. Whitespace does not matter. You can use the keyword `display` to print things into the console.
 
 This is how you do Hello World in Cobalt.
 ~~~
@@ -60,7 +60,7 @@ Hello World!
 7
 ~~~
 You can display strings, numbers, expressions, and variables``(for now)``.
-### Displaying variables
+#### Displaying variables
 If a variable is a number or an expression you can use the `+-*/%` operators. For example:
 ~~~
 var x = 3;
@@ -81,8 +81,22 @@ Would print:
 ~~~
 Hello, World!
 ~~~
-Currently, you still cannot do this:
+Currently, you still cannot display a string plus a variable:
 ~~~
 var x = "World!"
 display: "Hello, "+@x;
 ~~~
+Would give you an error.
+### User Input
+To get user input, use the keyword `input`. The arguments for this function are the display text and the variable you want to create. For example:
+~~~
+var fav_num = "";
+input: "Enter Your favourite number: ", @fav_num;
+display: @fav_num + " is your favourite number!";
+~~~
+Will return:
+~~~
+Enter Your favourite number: 9
+9 is your favourite number!
+~~~
+The variable `fav_num` is changed by the input function.
