@@ -1,3 +1,5 @@
+## Basics
+You **need** a semicolon at the end of each line. Whitespace does not matter. You can use the keyword `display` to print things into the console
 ## Types
 ### Numbers
 The operators are `+`, `-`, `*`, `/`, and `%`. Parentheses (`()`) can be used for grouping. Here are some examples:
@@ -5,7 +7,7 @@ The operators are `+`, `-`, `*`, `/`, and `%`. Parentheses (`()`) can be used fo
 6-3 = 3
 3+3 = 6
 5*5 = 25
-4/4 = 1
+4/2 = 2
 17/3 = 5
 17.0/3.0 = 5.66666666666666
 50-5*6 = 20
@@ -17,6 +19,27 @@ To define a string use quotes(`"text"`). Here is an example:
 ~~~
 "Hello, world!"
 ~~~
+## Variables
+### Defining variables
+Use the `var` keyword to define variables. A variable can be a string, an expression, or a number. Here is an example:
+~~~
+var x = "Hello world";
+var y = 10;
+var z = 10/2;
+~~~
+### Referencing variables
+Use the `@` symbol to reference a variable. The variable **must** be defined before it is referenced. For example:
+~~~
+var x = "I am a variable";
+display:@x
+~~~
+Would work because the variable `x` is already defined.
+
+Meanwhile:
+~~~
+display:@x;
+~~~
+Would not work because the variable `x` has not been defined.
 ## Keywords
 ### Display
 The display keyword shows in the console what it is given. For example:
@@ -25,10 +48,22 @@ display:"Hello World";
 display:30;
 display:3+4;
 ~~~
-The output of this is:
+Would output:
 ~~~
 Hello World!
 30
 7
 ~~~
-Notice how you need a semicolon at the end of each line. You can display strings, numbers, expressions, and variables``(for now)``.
+You can display strings, numbers, expressions, and variables``(for now)``.
+### Displaying variables
+If a variable is a number or an expression you can use the `+-*/%` operators. For example:
+~~~
+var x = 3;
+display: x + 4;
+display: x * 5;
+~~~
+Would display:
+~~~
+7
+15
+~~~
