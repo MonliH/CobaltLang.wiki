@@ -81,3 +81,8 @@ Would print:
 ~~~
 Hello, World!
 ~~~
+Currently, you still cannot do this:
+~~~
+var x = "World!"
+display: "Hello, "+@x;
+~~~
