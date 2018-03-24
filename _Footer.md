@@ -1,1 +1,1 @@
-Cobalt Docs
+Cobalt is a dynamically typed programming language that is transpiled to the Golang.
