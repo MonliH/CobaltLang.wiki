@@ -1,5 +1,10 @@
 ## Basics
-You **need** a semicolon at the end of each line. Whitespace does not matter. You can use the keyword `display` to print things into the console
+You **need** a semicolon at the end of each line. Whitespace does not matter. You can use the keyword `display` to print things into the console.
+
+This is how you do Hello World in Cobalt.
+~~~
+display: "Hello, World!";
+~~~
 ## Types
 ### Numbers
 The operators are `+`, `-`, `*`, `/`, and `%`. Parentheses (`()`) can be used for grouping. Here are some examples:
