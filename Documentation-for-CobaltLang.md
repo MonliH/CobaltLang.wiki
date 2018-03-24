@@ -72,3 +72,12 @@ Would display:
 7
 15
 ~~~
+You can also display a variable plus(`+`) a string. Here is an example:
+~~~
+var x = "Hello, "
+display: @x+"World!"
+~~~
+Would print:
+~~~
+Hello, World!
+~~~
