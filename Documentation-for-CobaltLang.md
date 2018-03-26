@@ -60,7 +60,7 @@ Hello World!
 7
 ~~~
 You can display strings, numbers, expressions, and variables``(for now)``.
-#### Displaying variables
+### Displaying variables
 If a variable is a number or an expression you can use the `+-*/%` operators. For example:
 ~~~
 var x = 3;
