@@ -100,3 +100,33 @@ Enter Your favourite number: 9
 9 is your favourite number!
 ~~~
 The variable `fav_num` is changed by the input function.
+## Conditionals
+### Conditions
+The `==` is equivalent to equals. For example:
+~~~
+30 + 5 == 35
+~~~
+Would return `true`. While:
+~~~
+30 + 5 == 34
+~~~
+Would return `false`.
+Here is a handy chart for all the keywords:
+~~~
+== equal to
+!= not equal to
+< less than 
+<= less than or equal to 
+> greater than
+>= greater than or equal to
+&& and
+|| or
+~~~
+### If Statements
+If statements look like this:
+~~~
+if: condition {
+  Stuff to run
+}
+~~~
+You do not have to indent in the if statement.
