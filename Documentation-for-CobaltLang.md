@@ -88,10 +88,10 @@ display: "Hello, "+@x;
 ~~~
 Would give you an error.
 ### User Input
-To get user input, use the keyword `input`. The arguments for this function are the display text and the variable you want to create. For example:
+To get user input, use the keyword `input`. The arguments for this function are the display text, the variable you want to create, and the type it's going to change to and be used for. For example:
 ~~~
 var fav_num = "";
-input: "Enter Your favourite number: ", @fav_num;
+input: "Enter Your favourite number: ", @fav_num, str;
 display: @fav_num + " is your favourite number!";
 ~~~
 Will return:
