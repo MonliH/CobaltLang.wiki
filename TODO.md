@@ -3,4 +3,8 @@
 * ~~Make numbers and expresions~~
 * ~~Make variables~~
 * ~~Make user input~~
-* Make conditionals
+* ~~Make conditionals(if)~~
+* Make conditionals(else if)
+* Make conditionals(else)
+* Make for loops
+* Make while loops
