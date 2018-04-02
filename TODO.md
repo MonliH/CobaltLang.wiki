@@ -8,3 +8,4 @@
 * Make conditionals(else)
 * Make for loops
 * Make while loops
+* Make functions
